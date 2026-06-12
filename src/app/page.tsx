@@ -76,23 +76,23 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/medic-recommending-supplements-painkillers-medical-insurance_482257-124742.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medic-recommending-supplements-painkillers-medical-insurance_482257-124742.jpg?_wi=1",
           imageAlt: "MedPriceCheck dashboard showing healthcare analytics",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/digital-banking-transparent-screen_53876-105382.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/digital-banking-transparent-screen_53876-105382.jpg?_wi=1",
           imageAlt: "Interactive healthcare price comparison interface",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-elder-woman-sanitizing-her-smartphone_23-2148492366.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-elder-woman-sanitizing-her-smartphone_23-2148492366.jpg?_wi=1",
           imageAlt: "Mobile app displaying MRI cost estimate",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-friends-reading-messages_23-2150104784.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-friends-reading-messages_23-2150104784.jpg?_wi=1",
           imageAlt: "HR team collaborating on MedPriceCheck platform",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/analyzing-income-chart_1098-16893.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/analyzing-income-chart_1098-16893.jpg?_wi=1",
           imageAlt: "Close-up of hands using MedPriceCheck on laptop",
         },
         {
@@ -142,7 +142,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/man-with-smartphone-laptop_23-2147689153.jpg",
             imageAlt: "Broker tool on mobile phone",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/medic-recommending-supplements-painkillers-medical-insurance_482257-124742.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medic-recommending-supplements-painkillers-medical-insurance_482257-124742.jpg?_wi=2",
           imageAlt: "employer dashboard mobile app healthcare",
         },
         {
@@ -156,7 +156,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-vector/charity-app-concept_23-2148629239.jpg",
             imageAlt: "Employer dashboard on mobile phone",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/digital-banking-transparent-screen_53876-105382.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/digital-banking-transparent-screen_53876-105382.jpg?_wi=2",
           imageAlt: "employer dashboard mobile app healthcare",
         },
         {
@@ -170,7 +170,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design-smartphone_23-2150165972.jpg",
             imageAlt: "Data quality score on mobile",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-elder-woman-sanitizing-her-smartphone_23-2148492366.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-elder-woman-sanitizing-her-smartphone_23-2148492366.jpg?_wi=2",
           imageAlt: "employer dashboard mobile app healthcare",
         },
         {
@@ -184,7 +184,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-vector/goals-habits-tracking-app_23-2148623421.jpg",
             imageAlt: "Consumer price transparency on mobile",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-friends-reading-messages_23-2150104784.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-friends-reading-messages_23-2150104784.jpg?_wi=2",
           imageAlt: "employer dashboard mobile app healthcare",
         },
         {
@@ -198,7 +198,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-working-as-nurse-holding-smartphone-with-touch-screen-studio-medical-assistant-wearing-stethoscope-blue-uniform-gloves-while-using-cellphone-isolated-background_482257-28983.jpg",
             imageAlt: "API integration on mobile",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/analyzing-income-chart_1098-16893.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/analyzing-income-chart_1098-16893.jpg?_wi=2",
           imageAlt: "employer dashboard mobile app healthcare",
         },
       ]}
